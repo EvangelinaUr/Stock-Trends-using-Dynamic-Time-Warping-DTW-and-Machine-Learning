@@ -25,7 +25,7 @@ Selected k = 25 to segment the cleaned asset universe.
 Fit a TimeSeriesKMeans model using the DTW metric to capture temporal alignments.
 Calculated a DTW Silhouette Score of 0.3404 over 495 samples to evaluate cluster coherence and separation.
 4. Cluster Visualizations & Analysis
-Normalized all time-series prices relative to their starting values ($Price_{t} / Price_{0}) to evaluate relative growth percentages rather than nominal scale.
+Normalized all time-series prices relative to their starting values (Price_{t} / Price_{0}) to evaluate relative growth percentages rather than nominal scale.
 Iterated over each cluster to output comparative trendlines, making it easy to identify:
 Hyper-growth stocks (such as high-momentum tech firms grouped in Cluster 6).
 Highly stable, low-volatility assets.
