@@ -16,12 +16,12 @@ Data Cleaning:
 Dropped tickers with completely missing values.
 Enforced a threshold requiring at least 80% of historical weekly data to be present.
 Applied forward-filling followed by backward-filling (ffill().bfill()) to handle temporary gaps in data.
-2. Hyperparameter Tuning (Optimal $k$$k$ Sweep)
-Evaluated the Sum of Squared Distances (Inertia/SSD) across potential cluster sizes ($k = 10$$k = 10$ to $k = 140$$k = 140$) in increments of 10.
+2. Hyperparameter Tuning (Optimal k Sweep)
+Evaluated the Sum of Squared Distances (Inertia/SSD) across potential cluster sizes (k=10 to k = 140) in increments of 10.
 Utilized parallel processing (n_jobs=-1) to accelerate the highly intensive DTW distance matrix calculations.
 Used the Elbow Method to visualize the diminishing returns of increasing cluster counts.
 3. Model Development & Evaluation
-Selected $k = 25$$k = 25$ to segment the cleaned asset universe.
+Selected k = 25 to segment the cleaned asset universe.
 Fit a TimeSeriesKMeans model using the DTW metric to capture temporal alignments.
 Calculated a DTW Silhouette Score of 0.3404 over 495 samples to evaluate cluster coherence and separation.
 4. Cluster Visualizations & Analysis
